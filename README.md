@@ -2,7 +2,7 @@
 
 > A lightweight behavioral tracking sensor and real-time CRO diagnosis dashboard for Shopify D2C stores. Built with FastAPI, Tailwind CSS, Alpine.js, and Gemini AI.
 
-Live Demo: `https://your-render-url.onrender.com` (Note: Render's free tier spins down after inactivity—please allow ~30 seconds for cold start.)
+Live Demo: `https://leakradar.onrender.com` (Note: Render's free tier spins down after inactivity—please allow ~30 seconds for cold start.)
 
 ---
 
